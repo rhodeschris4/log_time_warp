@@ -1,0 +1,30 @@
+{"ts":"2024-01-01T00:00:00Z","kind":"request","route":"/","status":200,"ms":12.3,"msg":"ok"}
+{"ts":"2024-01-01T00:00:00.200Z","kind":"request","route":"/login","status":302,"ms":20.1}
+{"ts":"2024-01-01T00:00:00.400Z","kind":"request","route":"/login","status":200,"ms":45.8}
+{"ts":"2024-01-01T00:00:00.650Z","kind":"request","route":"/api/items","status":200,"ms":18.7}
+{"ts":"2024-01-01T00:00:00.900Z","kind":"request","route":"/api/items","status":500,"ms":88.2,"msg":"db timeout"}
+{"ts":"2024-01-01T00:00:01.100Z","kind":"request","route":"/api/items","status":200,"ms":16.2}
+{"ts":"2024-01-01T00:00:01.300Z","kind":"request","route":"/api/items/1","status":200,"ms":14.4}
+{"ts":"2024-01-01T00:00:01.500Z","kind":"request","route":"/api/items/2","status":404,"ms":9.1,"msg":"not found"}
+{"ts":"2024-01-01T00:00:01.800Z","kind":"request","route":"/","status":200,"ms":10.4}
+{"ts":"2024-01-01T00:00:02.050Z","kind":"request","route":"/search","status":200,"ms":33.8}
+{"ts":"2024-01-01T00:00:02.250Z","kind":"request","route":"/search","status":200,"ms":28.6}
+{"ts":"2024-01-01T00:00:02.500Z","kind":"request","route":"/search","status":200,"ms":31.2}
+{"ts":"2024-01-01T00:00:02.700Z","kind":"request","route":"/search","status":503,"ms":120.0,"msg":"upstream unavailable"}
+{"ts":"2024-01-01T00:00:02.900Z","kind":"request","route":"/api/items/3","status":200,"ms":13.9}
+{"ts":"2024-01-01T00:00:03.100Z","kind":"request","route":"/api/items/4","status":200,"ms":12.4}
+{"ts":"2024-01-01T00:00:03.300Z","kind":"request","route":"/api/items/5","status":200,"ms":11.8}
+{"ts":"2024-01-01T00:00:03.600Z","kind":"request","route":"/profile","status":200,"ms":42.1}
+{"ts":"2024-01-01T00:00:03.900Z","kind":"request","route":"/profile","status":401,"ms":7.4,"msg":"unauthorized"}
+{"ts":"2024-01-01T00:00:04.100Z","kind":"request","route":"/profile","status":200,"ms":39.2}
+{"ts":"2024-01-01T00:00:04.300Z","kind":"request","route":"/settings","status":200,"ms":21.7}
+{"ts":"2024-01-01T00:00:04.600Z","kind":"request","route":"/settings","status":500,"ms":77.2}
+{"ts":"2024-01-01T00:00:04.900Z","kind":"request","route":"/settings","status":200,"ms":19.6}
+{"ts":"2024-01-01T00:00:05.100Z","kind":"request","route":"/api/items","status":200,"ms":14.7}
+{"ts":"2024-01-01T00:00:05.300Z","kind":"request","route":"/api/items","status":200,"ms":15.3}
+{"ts":"2024-01-01T00:00:05.500Z","kind":"request","route":"/api/items","status":200,"ms":16.1}
+{"ts":"2024-01-01T00:00:05.700Z","kind":"request","route":"/api/items","status":200,"ms":17.9}
+{"ts":"2024-01-01T00:00:05.900Z","kind":"request","route":"/api/items","status":200,"ms":16.8}
+{"ts":"2024-01-01T00:00:06.200Z","kind":"request","route":"/health","status":200,"ms":5.2}
+{"ts":"2024-01-01T00:00:06.500Z","kind":"request","route":"/health","status":200,"ms":5.1}
+{"ts":"2024-01-01T00:00:06.800Z","kind":"request","route":"/health","status":200,"ms":5.0}
